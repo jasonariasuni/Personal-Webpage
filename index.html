@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Jason Arias Profile</title>
+
+  <!-- css file must be in the same folder as this html file -->
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+  <header class="top-bar">
+    <h1>Jason Arias</h1>
+
+    <nav>
+      <button onclick="scrollToSection('about')">About</button>
+      <button onclick="scrollToSection('skills')">Skills</button>
+      <button onclick="scrollToSection('projects')">Projects</button>
+      <button onclick="scrollToSection('experience')">Experience</button>
+      <button onclick="scrollToSection('contact')">Contact</button>
+    </nav>
+
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/jason-arias-0b6796292/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+          <path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.28c-.97 0-1.75-.79-1.75-1.75s.78-1.75 1.75-1.75 1.75.79 1.75 1.75-.79 1.75-1.75 1.75zm13.5 11.28h-3v-5.5c0-1.31-.01-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9v5.6h-3v-10h2.88v1.35h.04c.4-.75 1.37-1.54 2.82-1.54 3.02 0 3.58 1.99 3.58 4.58v5.61z"/>
+        </svg>
+      </a>
+      <a href="https://github.com/jasonariasuni" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+          <path d="M12 .5c-6.62 0-12 5.38-12 12 0 5.3 3.44 9.79 8.21 11.37.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.35-1.76-1.35-1.76-1.1-.75.08-.74.08-.74 1.22.09 1.86 1.26 1.86 1.26 1.08 1.85 2.83 1.32 3.52 1.01.11-.79.42-1.32.76-1.62-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.31-.54-1.56.12-3.25 0 0 1.01-.32 3.31 1.23.96-.27 1.99-.4 3.01-.4 1.02 0 2.05.14 3.01.4 2.3-1.55 3.31-1.23 3.31-1.23.66 1.69.24 2.94.12 3.25.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.89-.01 3.28 0 .32.21.7.83.58 4.77-1.58 8.21-6.07 8.21-11.37 0-6.62-5.38-12-12-12z"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="profile-card">
+
+      <div class="profile-image-box">
+        <!-- change profile.jpg if your image has another name -->
+        <img src="./images/profile.jpg" alt="Jason Arias profile picture">
+      </div>
+
+      <div class="profile-info">
+        <h2>@jasonarias</h2>
+
+        <div class="stats">
+          <div>
+            <strong>3</strong>
+            <span>Projects</span>
+          </div>
+
+          <div>
+            <strong>12</strong>
+            <span>Skills</span>
+          </div>
+
+          <div>
+            <strong>2027</strong>
+            <span>Graduation</span>
+          </div>
+        </div>
+
+        <h3>Jason Arias</h3>
+
+        <p>
+          Computer Science student at Virginia Commonwealth University with a
+          concentration in Cybersecurity and a minor in Information Systems.
+        </p>
+
+        <p class="bio">
+          Python | Java | HTML | CSS | JavaScript | React.js | Linux
+        </p>
+      </div>
+
+    </section>
+
+    <section class="tabs">
+      <button onclick="scrollToSection('about')">About Me</button>
+      <button onclick="scrollToSection('projects')">Posts</button>
+      <button onclick="scrollToSection('skills')">Skills</button>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+
+      <p>
+        I am pursuing a Bachelor of Science in Computer Science at Virginia
+        Commonwealth University. I am interested in web development, IT,
+        cybersecurity, and building useful technology projects.
+      </p>
+
+      <div class="info-card">
+        <h3>Virginia Commonwealth University</h3>
+        <p>Bachelor of Science in Computer Science</p>
+        <p>Concentration: Cybersecurity</p>
+        <p>Minor: Information Systems</p>
+        <p>Expected Graduation: May 2027</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+
+      <div class="skill-grid">
+        <span>Python</span>
+        <span>Java</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Bootstrap</span>
+        <span>C</span>
+        <span>React.js</span>
+        <span>Linux</span>
+        <span>Public Speaking</span>
+        <span>Leadership</span>
+        <span>Fluent Spanish</span>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+
+      <div class="post-grid">
+
+        <div class="post-card">
+          <div class="post-image-box">
+            <img src="./images/project1.jpg" alt="AI Fitness project image">
+          </div>
+
+          <div class="post-text">
+            <h3>AI Fitness & Nutrition Web App</h3>
+            <p>
+              Collaborated with classmates using Java and GitHub to develop an
+              AI-powered fitness app with workout and nutrition features.
+            </p>
+          </div>
+        </div>
+
+        <div class="post-card">
+          <div class="post-image-box">
+            <img src="./images/project2.jpg" alt="Portfolio system project image">
+          </div>
+
+          <div class="post-text">
+            <h3>Portfolio Template System</h3>
+            <p>
+              Led a team as IT Committee Chair to build a React.js and
+              GitHub-integrated portfolio system for DMC members.
+            </p>
+          </div>
+        </div>
+
+        <div class="post-card">
+          <div class="post-image-box">
+            <img src="./images/project3.jpg" alt="Personal website project image">
+          </div>
+
+          <div class="post-text">
+            <h3>Personal Website Portfolio</h3>
+            <p>
+              Designed and developed a personal portfolio website using HTML,
+              CSS, and JavaScript.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+
+      <div class="info-card">
+        <h3>Information Technology Intern</h3>
+        <p>Jaxa Event Designer | February 2023 - Present</p>
+        <p>
+          Installed and configured a secondary wireless access point to improve
+          network coverage and performance.
+        </p>
+      </div>
+
+      <div class="info-card">
+        <h3>Sales Associate</h3>
+        <p>New Balance Athletics, Inc. | May 2025 - Present</p>
+        <p>
+          Delivered customer solutions and handled sales transactions while
+          strengthening teamwork and problem-solving skills.
+        </p>
+      </div>
+
+      <div class="info-card">
+        <h3>IT Committee Chair</h3>
+        <p>Developing Men of Color | May 2024 - October 2025</p>
+        <p>
+          Led IT-related projects and supported technical growth for members
+          within the organization.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+
+      <div class="info-card contact-card">
+        <p><strong>Email:</strong> ariasje@vcu.edu</p>
+        <p><strong>Location:</strong> Richmond, Virginia</p>
+        <p><strong>Phone:</strong> (571)-789-9794</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Jason Arias</p>
+  </footer>
+
+  <!-- js file must be in the same folder as this html file -->
+  <script src="./script.js"></script>
+</body>
+</html>
