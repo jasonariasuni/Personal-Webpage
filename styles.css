@@ -229,6 +229,18 @@ main {
   gap: 25px;
 }
 
+.project-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform 0.2s;
+}
+
+.project-link:hover .post-card {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(131, 58, 180, 0.2);
+}
+
 .post-card {
   background-color: white;
   border: 2px solid;
@@ -236,6 +248,7 @@ main {
   border-radius: 12px;
   overflow: hidden;
   transition: transform 0.2s;
+  height: 100%;
 }
 
 .post-card:hover {
@@ -254,6 +267,16 @@ main {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* Use contain for PNG artwork so the full image scales inside the box */
+.post-image-box img[src$=".png"] {
+  object-fit: contain;
+  padding: 10px;
+  background-color: #111; /* helps transparent PNGs look good against a dark background */
 }
 
 .post-text {
